@@ -374,3 +374,11 @@ p {
   transform: translate(-50%, -50%);
 }
   */
+
+  @media (max-width: 768px) {
+  .spacer {
+    height: calc(100vh - 240px);   /* per browser vecchi */
+    height: calc(100svh - 240px);  /* altezza visibile con le barre aperte */
+    min-height: 80px;
+  }
+}
