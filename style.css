@@ -267,8 +267,8 @@ p {
     
     .spacer {
     /* più alto il numero sottratto, più gallery si intravede */
-    height: calc(100vh - 330px);   /* ← MODIFICATA (prima 240px) */
-    height: calc(100svh - 330px);  /* ← MODIFICATA (prima 240px) */
+    height: calc(100vh - 300px);   
+    height: calc(100svh - 300px);  
     min-height: 80px;
   }
 
