@@ -266,8 +266,13 @@ p {
     }
     
     .spacer {
-        height:500px;
-    }
+    /* più alto il numero sottratto, più gallery si intravede */
+    height: calc(100vh - 330px);   /* ← MODIFICATA (prima 240px) */
+    height: calc(100svh - 330px);  /* ← MODIFICATA (prima 240px) */
+    min-height: 80px;
+  }
+
+ 
 
     .bottom-section{
         width: 100%; /* Assicurati che la larghezza sia al 100% */
@@ -294,6 +299,7 @@ p {
 
      .image-gallery {
             gap: 5px;
+            margin-top: 24px;  
     }
     .responsive-header {
         display: none;
